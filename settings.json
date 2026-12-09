@@ -6,8 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "Kosinec-Tvpa.aternos.me:43772
+    ",
+    "port": 43772,
     "version": "",
     "try-creative": false
   },
